@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Garbage Classification</title>
+</head>
+
+<body>
+
+<h2>Garbage Classification</h2>
+
+<form method="POST" enctype="multipart/form-data">
+    <input type="file" name="file" required>
+    <br><br>
+    <button type="submit">Predict</button>
+</form>
+
+<br>
+
+{% if prediction %}
+<h3>Prediction: {{ prediction }}</h3>
+{% endif %}
+
+{% if img_path %}
+<img src="{{ img_path }}" width="250">
+{% endif %}
+
+</body>
+
+</html>
